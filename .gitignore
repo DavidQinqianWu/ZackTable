@@ -2,6 +2,12 @@
 /*
 !/.gitignore
 !/README.md
+!/i18n/
+/i18n/*
+!/i18n/README.de.md
+!/i18n/README.zh-CN.md
+!/i18n/README.fr.md
+!/i18n/README.es.md
 !/Images/
 /Images/*
 !/Images/Icon.png

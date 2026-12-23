@@ -1,0 +1,13 @@
+# Only publish the community page, its artwork and GitHub templates.
+/*
+!/.gitignore
+!/README.md
+!/Images/
+/Images/*
+!/Images/Icon.png
+!/Images/Preview.png
+!/.github/
+/.github/*
+!/.github/ISSUE_TEMPLATE/
+/.github/ISSUE_TEMPLATE/*
+!/.github/ISSUE_TEMPLATE/*.md

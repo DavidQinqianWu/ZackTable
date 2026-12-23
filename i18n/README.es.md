@@ -2,7 +2,7 @@
   <img src="../Images/Icon.png" width="104" height="104" alt="ZackTable">
 </p>
 <h1 align="center">ZackTable</h1>
-<p align="center">Un cliente nativo de PostgreSQL para Mac, de solo lectura.</p>
+<p align="center"><strong>Fast. Native. Beautiful. Private. Simple.</strong></p>
 <p align="center">
   <a href="../README.md">English</a> ·
   <a href="README.de.md">Deutsch</a> ·
@@ -16,39 +16,41 @@
   <a href="https://github.com/ZackTableApp/ZackTable/issues/new?template=bug_report.md">Informar de un error</a>
 </p>
 
-**ZackTable** combina la expresión alemana *zack!* *【tsak】* con *table*, que en inglés significa «tabla», como las de una base de datos. Pulsa **⌘P**, escribe unas letras y ¡*zack*! Ahí tienes la tabla en un abrir y cerrar de ojos.
+En alemán, *zack!* *【tsak】* significa «¡así de rápido!» ⚡
 
-Vivo en Alemania y desarrollo ZackTable por mi cuenta. A veces solo quiero comprobar si una columna se llama `created_at` o `created_on` y volver a mi código. Me inspiré en [TablePlus](https://tableplus.com/) para crear una app ligera para Mac con Swift, SwiftUI y AppKit.
+Así de fácil debería ser encontrar una tabla. Pulsa **⌘P**, escribe unas letras y ¡*zack*! Ahí la tienes.
 
-El editor SQL te sugiere nombres de tablas y columnas de tu base de datos. Puedes comparar resultados en varias pestañas y elegir si quieres guardar el historial de consultas en tu Mac. La interfaz está disponible en inglés y alemán.
+**ZackTable** es un cliente ligero de PostgreSQL para Mac, de solo lectura. Lo creé con SwiftUI y AppKit para darle una interfaz nativa, limpia y agradable a la vista, por la que puedas moverte con rapidez. La app está disponible en inglés y alemán.
 
-## Construyamos ZackTable juntos
-
-Los agentes de IA pueden ayudarme a escribir código. Tú sabes qué cinco clics repites cincuenta veces al día. ¿Y si bastara con uno? [Comparte tu idea en GitHub Discussions](https://github.com/ZackTableApp/ZackTable/discussions). Con unas frases basta. No hace falta escribir código ni abrir una pull request.
-
-> **Si acepto tu propuesta, podrás usar ZackTable gratis de por vida.**
->
-> Si Apple permite usar códigos promocionales para este fin, te enviaré uno en privado cuando ZackTable esté disponible en el Mac App Store. Podrás descargar gratis la versión completa y recibir las mismas actualizaciones que quienes compren la app.
-
-<details>
-<summary><strong>De tu idea a tu copia gratuita</strong></summary>
-
-### ¿Cómo puedo proponer una idea?
-
-[Publica tu propuesta en la categoría Ideas](https://github.com/ZackTableApp/ZackTable/discussions/categories/ideas) en el idioma que prefieras. Cuéntame qué querías hacer, qué te hizo perder tiempo y qué te habría resultado más fácil. Si ya hay una conversación sobre el tema, añade tu ejemplo allí.
-
-> Suelo hacer un `JOIN` entre `users AS u` y `orders AS o`. ¿Podría el editor sugerirme solo las columnas de `users` al escribir `u.` y las de `orders` al escribir `o.`? Así me ahorraría recorrer las dos listas.
-
-### ¿Qué pasa después?
-
-Si acepto tu propuesta, te responderé en el mismo hilo para contarte qué voy a cambiar. Cuando publique el cambio, indicaré allí el número de versión y cómo probarlo.
-
-Antes del lanzamiento confirmaré cómo recibirás la app. Si recibes un código, [canjéalo en el Mac App Store](https://support.apple.com/es-es/guide/app-store/fir075860b0c/mac) antes de que caduque. No hace falta comprar nada, puntuar la app ni escribir una reseña.
-
-</details>
+- ⌨️ **¿Era `created_at` o `created_on`?** Mientras escribes, el editor SQL te sugiere tablas y columnas de tu base de datos. Abre otra pestaña para comparar resultados sin perder la primera consulta.
+- 🔒 **Tus consultas van directas a tu base de datos.** En las conexiones remotas, ZackTable comprueba la identidad del servidor. Las consultas se ejecutan en transacciones de solo lectura. Sin cuenta de ZackTable, sin analíticas y sin procesos auxiliares en segundo plano.
+- 🧹 **Tu Mac, tus reglas.** Elige **Use Without Saving** para conservar el historial de las nuevas consultas solo en memoria o selecciona una carpeta para tu espacio de trabajo. Antes de desinstalar la app, abre **Settings → Prepare for Uninstall…** para revisar tus espacios de trabajo y preferencias y elegir cuáles borrar.
 
 ![ZackTable muestra un esquema de PostgreSQL, una consulta que combina dos tablas y resultados de ejemplo](../Images/Preview.png)
 
-Este es el espacio público de la comunidad de ZackTable. El código fuente de la app es privado.
+## Construyamos ZackTable juntos
 
-**Protege tus datos.** Usa ejemplos ficticios y revisa las capturas de pantalla antes de publicarlas. No compartas contraseñas, cadenas de conexión, datos de clientes ni archivos del espacio de trabajo.
+💡 **Tu primera aportación puede ser una sola frase.**
+
+Soy desarrollador y vivo en Alemania. Mi asistente de programación con IA sabe escribir en Swift, pero nunca le he oído decir entre suspiros «¿De verdad tengo que hacer clic ahí cinco veces?». Seguro que tú sí lo has dicho. 😉
+
+Lo que más me gusta del código abierto es que cualquiera puede ayudar a dar forma a las herramientas que usa. El código fuente de ZackTable es privado, pero la conversación está abierta a todos.
+
+> «¿Podría hacer clic en el `customer_id` de un pedido e ir directamente a ese cliente?»
+
+[Comparte tu idea](https://github.com/ZackTableApp/ZackTable/discussions/categories/ideas) en el idioma que prefieras. No hace falta escribir código ni abrir una pull request.
+
+> 🎁 **Si acepto tu propuesta, podrás usar ZackTable gratis de por vida**, con las mismas actualizaciones que quienes compren la app.
+
+Si Apple permite usar códigos promocionales para este programa, te enviaré el tuyo en privado cuando lance ZackTable en el Mac App Store. Antes del lanzamiento te confirmaré cómo recibirás la app.
+
+<details>
+<summary><strong>De tu primera propuesta a tu copia gratuita</strong></summary>
+
+1. **Cuéntame qué te hizo perder tiempo.** ¿Qué intentabas hacer? ¿Cómo te gustaría que funcionara? Si alguien ya ha propuesto lo mismo, añade tu ejemplo a ese hilo.
+2. **Sigue el hilo.** Si acepto tu propuesta, te responderé allí para contarte qué tengo pensado cambiar. Cuando publique el cambio, volveré al hilo para indicar el número de versión y explicar cómo probarlo.
+3. **Consigue la versión completa.** Si recibes un código, [canjéalo en el Mac App Store](https://support.apple.com/es-es/guide/app-store/fir075860b0c/mac) antes de que caduque. No hace falta comprar nada, puntuar la app ni escribir una reseña.
+
+</details>
+
+**No publiques datos privados.** Usa ejemplos ficticios y revisa las capturas de pantalla antes de compartirlas. Omite las contraseñas, las cadenas de conexión, los datos de clientes y los archivos del espacio de trabajo.

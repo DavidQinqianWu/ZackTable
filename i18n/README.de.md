@@ -2,7 +2,7 @@
   <img src="../Images/Icon.png" width="104" height="104" alt="ZackTable">
 </p>
 <h1 align="center">ZackTable</h1>
-<p align="center">Ein nativer PostgreSQL-Client für den Mac mit reinem Lesezugriff.</p>
+<p align="center"><strong>Fast. Native. Beautiful. Private. Simple.</strong></p>
 <p align="center">
   <a href="../README.md">English</a> ·
   <strong>Deutsch</strong> ·
@@ -16,39 +16,41 @@
   <a href="https://github.com/ZackTableApp/ZackTable/issues/new?template=bug_report.md">Fehler melden</a>
 </p>
 
-Der Name **ZackTable** verbindet das deutsche *zack!* *【tsak】* mit dem englischen Wort *table* für „Tabelle“. Du drückst **⌘P**, tippst ein paar Buchstaben und *zack!* Schon ist die Tabelle da.
+Auf Deutsch heißt *zack!* *【tsak】* so viel wie „und schon ist’s erledigt!“ ⚡
 
-Ich lebe in Deutschland und entwickle ZackTable allein. Manchmal will ich nur kurz nachsehen, ob eine Spalte `created_at` oder `created_on` heißt, und dann direkt weiterprogrammieren. [TablePlus](https://tableplus.com/) hat mich dazu inspiriert, für solche Momente eine schlanke Mac-App zu bauen. Dafür nutze ich Swift, SwiftUI und AppKit.
+So schnell solltest du eine Tabelle finden. Drück **⌘P**, tipp ein paar Buchstaben ein und *zack!* Schon ist deine Tabelle da.
 
-Der SQL-Editor schlägt dir Tabellen- und Spaltennamen aus deiner Datenbank vor. Du kannst Ergebnisse in mehreren Tabs vergleichen und selbst entscheiden, ob du den Abfrageverlauf auf deinem Mac speicherst. Die App gibt es auf Deutsch und Englisch.
+**ZackTable** ist ein schlanker PostgreSQL-Client für den Mac mit reinem Lesezugriff. Mit SwiftUI und AppKit habe ich eine native Mac-Oberfläche gestaltet, die angenehm fürs Auge ist und in der du dich schnell zurechtfindest. Die App gibt es auf Deutsch und Englisch.
+
+- ⌨️ **Hieß die Spalte `created_at` oder `created_on`?** Beim Tippen schlägt dir der SQL-Editor Tabellen und Spalten aus deiner Datenbank vor. Öffne einen zweiten Tab, um die Ergebnisse zu vergleichen. Deine erste Abfrage bleibt dabei erhalten.
+- 🔒 **Deine Abfragen gehen direkt an deine Datenbank.** Bei Remote-Verbindungen prüft ZackTable die Identität des Servers. Abfragen laufen in Transaktionen mit reinem Lesezugriff. Kein ZackTable-Konto, keine Nutzungsanalyse, kein Hilfsprogramm im Hintergrund.
+- 🧹 **Dein Mac, deine Regeln.** Wählst du **Ohne Speichern**, bleibt der Verlauf neuer Abfragen nur im Arbeitsspeicher. Du kannst auch einen Ordner für deinen Arbeitsbereich wählen. Unter **Einstellungen → Deinstallation vorbereiten…** kannst du vor der Deinstallation deine Arbeitsbereiche und Einstellungen prüfen und gezielt entfernen.
+
+![ZackTable mit einem PostgreSQL-Schema, einem Join über zwei Tabellen und Beispielergebnissen](../Images/Preview.png)
 
 ## Lass uns ZackTable gemeinsam entwickeln
 
-KI-Agenten helfen mir beim Programmieren. Du weißt, welche fünf Klicks du jeden Tag fünfzigmal wiederholst. Könnte dafür ein einziger Klick reichen? [Teile deine Idee in GitHub Discussions](https://github.com/ZackTableApp/ZackTable/discussions). Ein paar Sätze reichen. Du brauchst weder Code noch einen Pull Request.
+💡 **Für deinen ersten Beitrag reicht ein Satz.**
 
-> **Wenn ich deinen Vorschlag übernehme, kannst du ZackTable lebenslang kostenlos nutzen.**
->
-> Falls Apple dafür Promo-Codes erlaubt, schicke ich dir einen Code privat, sobald ZackTable im Mac App Store verfügbar ist. Damit bekommst du die Vollversion kostenlos und erhältst dieselben Updates wie zahlende Nutzer.
+Ich bin Entwickler und lebe in Deutschland. Mein KI-Assistent kann Swift. Aber ein genervtes „Muss ich dafür wirklich fünfmal klicken?“ ist ihm noch nie rausgerutscht. Dir bestimmt schon. 😉
+
+An Open Source gefällt mir, dass alle die Werkzeuge mitgestalten können, die sie selbst nutzen. Der Quellcode von ZackTable ist privat, die Diskussion steht allen offen.
+
+> „Kann ich in einer Bestellung auf `customer_id` klicken und direkt zum Kunden springen?“
+
+[Teile deine Idee](https://github.com/ZackTableApp/ZackTable/discussions/categories/ideas) in der Sprache, die dir am liebsten ist. Du brauchst weder Code noch einen Pull Request.
+
+> 🎁 **Wenn ich deine Idee übernehme, kannst du ZackTable lebenslang kostenlos nutzen.** Du bekommst dieselben Updates wie zahlende Nutzer.
+
+Falls Apple für dieses Programm Promo-Codes erlaubt, schicke ich dir deinen Code privat, sobald ZackTable im Mac App Store erscheint. Wie du die App bekommst, gebe ich vor dem Start bekannt.
 
 <details>
 <summary><strong>Von deiner Idee zur kostenlosen Vollversion</strong></summary>
 
-### Wie kann ich eine Idee einreichen?
-
-[Schreib in der Kategorie „Ideas“](https://github.com/ZackTableApp/ZackTable/discussions/categories/ideas) in der Sprache, die dir am liebsten ist. Was wolltest du tun? Was hat dich aufgehalten? Wie sollte es stattdessen gehen? Falls es schon eine Diskussion dazu gibt, ergänze dort dein Beispiel.
-
-> Ich verknüpfe oft `users AS u` und `orders AS o`. Könnte mir der Editor nach `u.` nur die Spalten von `users` und nach `o.` nur die von `orders` vorschlagen? Dann müsste ich nicht durch beide Listen scrollen.
-
-### Wie geht es weiter?
-
-Wenn ich deine Idee übernehme, antworte ich in der Diskussion und erkläre, was ich ändern will. Sobald die Änderung verfügbar ist, schreibe ich dort, ab welcher Version du sie ausprobieren kannst und wie das geht.
-
-Vor dem Start gebe ich bekannt, wie du die App bekommst. Falls du einen Code erhältst, [löse ihn rechtzeitig im Mac App Store ein](https://support.apple.com/de-de/guide/app-store/fir075860b0c/mac). Du musst nichts kaufen und keine Bewertung oder Rezension abgeben.
+1. **Erzähl mir, was dich aufgehalten hat.** Was wolltest du tun? Wie sollte es deiner Meinung nach funktionieren? Falls es schon eine Diskussion dazu gibt, ergänze dort dein Beispiel.
+2. **Verfolge deine Idee.** Wenn ich sie übernehme, antworte ich in der Diskussion und erkläre, was ich ändern will. Sobald die Änderung verfügbar ist, schreibe ich dort, ab welcher Version du sie ausprobieren kannst und wie das geht.
+3. **Hol dir die Vollversion.** Falls du einen Code erhältst, [löse ihn im Mac App Store ein](https://support.apple.com/de-de/guide/app-store/fir075860b0c/mac), bevor er abläuft. Du musst nichts kaufen und keine Bewertung oder Rezension abgeben.
 
 </details>
 
-![ZackTable mit einem PostgreSQL-Schema, einer Abfrage über zwei Tabellen und Beispielergebnissen](../Images/Preview.png)
-
-Hier trifft sich die ZackTable-Community. Die Beiträge sind öffentlich. Der Quellcode der App bleibt privat.
-
-**Schütze deine Daten.** Nutze erfundene Beispiele und prüfe deine Screenshots vor dem Hochladen. Teile keine Passwörter, Verbindungszeichenfolgen, Kundendaten oder Arbeitsbereichsdateien.
+**Teile keine privaten Daten in öffentlichen Beiträgen.** Nutze erfundene Beispiele und prüfe deine Screenshots vor dem Hochladen. Lass Passwörter, Verbindungszeichenfolgen, Kundendaten und Dateien aus deinem Arbeitsbereich weg.

@@ -2,7 +2,7 @@
   <img src="Images/Icon.png" width="104" height="104" alt="ZackTable">
 </p>
 <h1 align="center">ZackTable</h1>
-<p align="center">A native, read-only PostgreSQL client for Mac.</p>
+<p align="center"><strong>Fast. Native. Beautiful. Private. Simple.</strong></p>
 <p align="center">
   <strong>English</strong> ·
   <a href="i18n/README.de.md">Deutsch</a> ·
@@ -16,39 +16,41 @@
   <a href="https://github.com/ZackTableApp/ZackTable/issues/new?template=bug_report.md">Report a bug</a>
 </p>
 
-In German, *zack!* *【tsak】* means “just like that!” Pair it with a database table and you get **ZackTable**. Press **⌘P**, type a few letters, and *zack!* There’s your table.
+In German, *zack!* *【tsak】* means “just like that!” ⚡
 
-I’m a solo developer based in Germany. Sometimes I just want to check whether a column is called `created_at` or `created_on` and get back to my code. Inspired by [TablePlus](https://tableplus.com/), I built a lightweight Mac app for those quick checks using Swift, SwiftUI and AppKit.
+That’s how finding a table should feel. Press **⌘P**, type a few letters, and *zack!* There’s your table.
 
-The SQL editor suggests table and column names from your database. You can compare results across tabs and choose whether to save query history on your Mac. The app is available in English and German.
+**ZackTable** is a lightweight, read-only PostgreSQL client for Mac. I built it with SwiftUI and AppKit for a clean, native interface that’s quick to navigate and easy on the eyes. The app is available in English and German.
+
+- ⌨️ **Was it `created_at` or `created_on`?** The SQL editor suggests tables and columns from your database as you type. Open another tab to compare results without losing your first query.
+- 🔒 **Your queries go straight to your database.** Remote connections verify the server’s identity, and queries run in read-only transactions. No ZackTable account, no analytics, no background helper.
+- 🧹 **Your Mac, your rules.** Choose **Use Without Saving** to keep new query history in memory, or pick a folder for your workspace. Before uninstalling, open **Settings → Prepare for Uninstall…** to review and remove selected workspaces and preferences.
+
+![ZackTable showing a PostgreSQL schema, a join across two tables and sample results](Images/Preview.png)
 
 ## Let’s build ZackTable together
 
-AI agents can help me write code. You know which five clicks you repeat fifty times a day. Could we turn them into one? [Share your idea in GitHub Discussions](https://github.com/ZackTableApp/ZackTable/discussions). A few sentences are enough. No code or pull request needed.
+💡 **Your first contribution could be one sentence.**
 
-> **If I adopt your idea, you’ll get free lifetime access to ZackTable.**
->
-> If Apple allows promo codes for this purpose, I’ll send you one privately once ZackTable is available on the Mac App Store. You’ll be able to download the full app for free and get the same updates as paying customers.
+I’m a developer living in Germany. My AI coding assistant can write Swift, but it’s never sighed and said, “Do I really have to click that five times?” You probably have. 😉
+
+What I love about open source is that anyone can help shape the tools they use. ZackTable’s source code is private, but the conversation is open.
+
+> “Could I click `customer_id` on an order and jump straight to that customer?”
+
+[Share your idea](https://github.com/ZackTableApp/ZackTable/discussions/categories/ideas) in any language. No code or pull request needed.
+
+> 🎁 **If I adopt your idea, you’ll get free lifetime access to ZackTable**, including the same updates as paying customers.
+
+If Apple allows promo codes for this program, I’ll send yours privately when ZackTable launches on the Mac App Store. I’ll confirm the delivery method before launch.
 
 <details>
 <summary><strong>From your first suggestion to your free copy</strong></summary>
 
-### What makes a useful suggestion?
-
-[Share an idea](https://github.com/ZackTableApp/ZackTable/discussions/categories/ideas) in any language. Tell me what you were trying to do, what slowed you down and what you wish had happened. If there’s already a thread, add your example there.
-
-> I often join `users AS u` and `orders AS o`. Could typing `u.` suggest just the columns from `users`, and `o.` just those from `orders`? That would save me scrolling through both lists.
-
-### What happens next?
-
-If I adopt your idea, I’ll reply in the thread with what I plan to change. When it ships, I’ll come back with the version number and a way to try it.
-
-I’ll confirm the delivery method before launch. If you receive a code, [redeem it in the Mac App Store](https://support.apple.com/guide/app-store/redeem-a-gift-card-or-download-code-fir075860b0c/mac) before it expires. No purchase, rating or review is required.
+1. **Tell me what slowed you down.** What were you trying to do? How would you like it to work? If someone has already suggested it, add your example to their thread.
+2. **Follow the idea.** If I adopt it, I’ll reply in the thread with what I plan to change. When it ships, I’ll come back with the version number and steps to try it.
+3. **Get the full app.** If you receive a code, [redeem it in the Mac App Store](https://support.apple.com/guide/app-store/redeem-a-gift-card-or-download-code-fir075860b0c/mac) before it expires. No purchase, rating or review is required.
 
 </details>
 
-![ZackTable showing a PostgreSQL schema, a join across two tables and sample results](Images/Preview.png)
-
-This is ZackTable’s public community space. The app’s source code stays private.
-
-**Protect your data.** Use fictional examples and check screenshots before posting. Leave out passwords, connection strings, customer data and workspace files.
+**Keep private data out of public posts.** Use fictional examples and check screenshots before sharing them. Leave out passwords, connection strings, customer data and workspace files.

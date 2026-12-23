@@ -2,7 +2,10 @@
   <img src="../Images/Icon.png" width="104" height="104" alt="ZackTable">
 </p>
 <h1 align="center">ZackTable</h1>
-<p align="center"><strong>Fast. Native. Beautiful. Private. Simple.</strong></p>
+<p align="center">
+  <strong>AI writes the code. You verify the data.</strong><br>
+  Ein nativer Datenbank-Client für den Mac, wenn du mit KI programmierst.
+</p>
 <p align="center">
   <a href="../README.md">English</a> ·
   <strong>Deutsch</strong> ·
@@ -16,9 +19,9 @@
   <a href="https://github.com/ZackTableApp/ZackTable/issues/new?template=bug_report.md">Fehler melden</a>
 </p>
 
-Auf Deutsch heißt *zack!* *【tsak】* so viel wie „und schon ist’s erledigt!“ ⚡
+Auf Deutsch heißt *zack!* *【tsak】* so viel wie „und schon ist’s erledigt!“
 
-So schnell solltest du eine Tabelle finden. Drück **⌘P**, tipp ein paar Buchstaben ein und *zack!* Schon ist deine Tabelle da.
+Dein KI-Assistent sagt, das Ticket sei geschlossen. Stimmt das? Drück **⌘P**, tipp ein paar Buchstaben ein und *zack!* Schon ist die Tabelle da. Schau dir den Status an. Sind auch beide Notizen noch da?
 
 **ZackTable** ist ein schlanker PostgreSQL-Client für den Mac mit reinem Lesezugriff. Mit SwiftUI und AppKit habe ich eine native Mac-Oberfläche gestaltet, die angenehm fürs Auge ist und in der du dich schnell zurechtfindest. Die App gibt es auf Deutsch und Englisch.
 
@@ -27,6 +30,18 @@ So schnell solltest du eine Tabelle finden. Drück **⌘P**, tipp ein paar Buchs
 - 🧹 **Dein Mac, deine Regeln.** Wählst du **Ohne Speichern**, bleibt der Verlauf neuer Abfragen nur im Arbeitsspeicher. Du kannst auch einen Ordner für deinen Arbeitsbereich wählen. Unter **Einstellungen → Deinstallation vorbereiten…** kannst du vor der Deinstallation deine Arbeitsbereiche und Einstellungen prüfen und gezielt entfernen.
 
 ![ZackTable mit einem PostgreSQL-Schema, einem Join über zwei Tabellen und Beispielergebnissen](../Images/Preview.png)
+
+<p align="center"><strong>Fast. Native. Beautiful. Private. Simple.</strong></p>
+
+## Warum ich ZackTable entwickelt habe
+
+Ich wollte wissen, wohin meine Abfragen gehen und was eine Datenbank-App auf meinem Mac hinterlässt. Mit ZackTable kannst du beides selbst prüfen.
+
+**Wohin gehen meine Abfragen?** ZackTable sendet SQL direkt an den PostgreSQL-Server, den du auswählst. Ich erhalte weder deine Abfragen noch die Ergebnisse und kann deine Abfragen über die App nicht mitlesen. Dein Datenbankserver kann sie protokollieren.
+
+**Was bleibt auf meinem Mac?** Ein gespeicherter Arbeitsbereich enthält Verbindungsdaten und abgeschickte SQL-Abfragen im Klartext, auch fehlgeschlagene. Ergebnisse und das Passwort aus dem Passwortfeld werden dort nicht gespeichert. Unter **Einstellungen → Lokale Daten → Im Finder anzeigen** findest du die Datei. Auch nach dem Löschen des lokalen Verlaufs können Einträge in Serverprotokollen, Backups oder synchronisierten Kopien verbleiben.
+
+**Probier es selbst aus.** Speichere einen neuen Testarbeitsbereich und führe `SELECT 6 * 7` in einer Testdatenbank aus. Sieh in einem Netzwerkmonitor nach, mit welchen Servern sich ZackTable verbindet. Öffne dann die Datei des Arbeitsbereichs. Im Verlauf steht die Abfrage. Das Ergebnis `42` siehst du in der Tabelle, die Ergebniszeile wird nicht mitgespeichert.
 
 ## Lass uns ZackTable gemeinsam entwickeln
 
@@ -54,3 +69,5 @@ Falls Apple für dieses Programm Promo-Codes erlaubt, schicke ich dir deinen Cod
 </details>
 
 **Teile keine privaten Daten in öffentlichen Beiträgen.** Nutze erfundene Beispiele und prüfe deine Screenshots vor dem Hochladen. Lass Passwörter, Verbindungszeichenfolgen, Kundendaten und Dateien aus deinem Arbeitsbereich weg.
+
+<p align="center"><strong>Code fast. Check faster. Zack! ⚡</strong></p>

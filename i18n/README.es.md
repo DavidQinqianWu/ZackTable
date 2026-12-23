@@ -2,7 +2,10 @@
   <img src="../Images/Icon.png" width="104" height="104" alt="ZackTable">
 </p>
 <h1 align="center">ZackTable</h1>
-<p align="center"><strong>Fast. Native. Beautiful. Private. Simple.</strong></p>
+<p align="center">
+  <strong>AI writes the code. You verify the data.</strong><br>
+  Un cliente de bases de datos nativo para Mac, pensado para programar con IA.
+</p>
 <p align="center">
   <a href="../README.md">English</a> ·
   <a href="README.de.md">Deutsch</a> ·
@@ -16,9 +19,9 @@
   <a href="https://github.com/ZackTableApp/ZackTable/issues/new?template=bug_report.md">Informar de un error</a>
 </p>
 
-En alemán, *zack!* *【tsak】* significa «¡así de rápido!» ⚡
+En alemán, *zack!* *【tsak】* significa «¡así de rápido!»
 
-Así de fácil debería ser encontrar una tabla. Pulsa **⌘P**, escribe unas letras y ¡*zack*! Ahí la tienes.
+Tu asistente de IA dice que el ticket está cerrado. ¿Seguro? Pulsa **⌘P**, escribe unas letras y ¡*zack*! Ahí tienes la tabla. Comprueba el estado y echa un vistazo a las notas. ¿Siguen ahí las dos?
 
 **ZackTable** es un cliente ligero de PostgreSQL para Mac, de solo lectura. Lo creé con SwiftUI y AppKit para darle una interfaz nativa, limpia y agradable a la vista, por la que puedas moverte con rapidez. La app está disponible en inglés y alemán.
 
@@ -27,6 +30,18 @@ Así de fácil debería ser encontrar una tabla. Pulsa **⌘P**, escribe unas le
 - 🧹 **Tu Mac, tus reglas.** Elige **Use Without Saving** para conservar el historial de las nuevas consultas solo en memoria o selecciona una carpeta para tu espacio de trabajo. Antes de desinstalar la app, abre **Settings → Prepare for Uninstall…** para revisar tus espacios de trabajo y preferencias y elegir cuáles borrar.
 
 ![ZackTable muestra un esquema de PostgreSQL, una consulta que combina dos tablas y resultados de ejemplo](../Images/Preview.png)
+
+<p align="center"><strong>Fast. Native. Beautiful. Private. Simple.</strong></p>
+
+## Por qué creé ZackTable
+
+Quería saber adónde iban mis consultas y qué dejaba una app de bases de datos en mi Mac. Con ZackTable puedes comprobar ambas cosas.
+
+**¿Adónde van mis consultas?** ZackTable envía el SQL directamente al servidor PostgreSQL que elijas. No recibo tus consultas ni sus resultados, y tampoco puedo ver lo que consultas a través de la app. Tu servidor puede guardar un registro de las consultas.
+
+**¿Qué se queda en mi Mac?** Si guardas el espacio de trabajo, el archivo conserva en texto plano los datos de conexión y las consultas SQL enviadas, incluso las que fallaron. No guarda los resultados ni el contenido del campo de contraseña. Para localizar el archivo, abre **Settings → Local Data → Show in Finder**. Al borrar el historial local, podrían quedar datos en los registros del servidor, las copias de seguridad o las copias sincronizadas.
+
+**Haz la prueba.** Guarda un espacio de trabajo nuevo y ejecuta `SELECT 6 * 7` en una base de datos de prueba. Observa en un monitor de red a qué servidores se conecta ZackTable. Abre después el archivo del espacio de trabajo. Verás la consulta en el historial. El resultado `42` aparece en la tabla y no se guarda en el archivo.
 
 ## Construyamos ZackTable juntos
 
@@ -54,3 +69,5 @@ Si Apple permite usar códigos promocionales para este programa, te enviaré el 
 </details>
 
 **No publiques datos privados.** Usa ejemplos ficticios y revisa las capturas de pantalla antes de compartirlas. Omite las contraseñas, las cadenas de conexión, los datos de clientes y los archivos del espacio de trabajo.
+
+<p align="center"><strong>Code fast. Check faster. Zack! ⚡</strong></p>

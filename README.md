@@ -2,7 +2,10 @@
   <img src="Images/Icon.png" width="104" height="104" alt="ZackTable">
 </p>
 <h1 align="center">ZackTable</h1>
-<p align="center"><strong>Fast. Native. Beautiful. Private. Simple.</strong></p>
+<p align="center">
+  <strong>AI writes the code. You verify the data.</strong><br>
+  A native Mac database client for the AI coding era.
+</p>
 <p align="center">
   <strong>English</strong> ·
   <a href="i18n/README.de.md">Deutsch</a> ·
@@ -16,9 +19,9 @@
   <a href="https://github.com/ZackTableApp/ZackTable/issues/new?template=bug_report.md">Report a bug</a>
 </p>
 
-In German, *zack!* *【tsak】* means “just like that!” ⚡
+In German, *zack!* *【tsak】* means “just like that!”
 
-That’s how finding a table should feel. Press **⌘P**, type a few letters, and *zack!* There’s your table.
+Your coding assistant says the ticket is closed. Is it? Press **⌘P**, type a few letters, and *zack!* There’s your table. Check the status, then look up the notes. Are both still there?
 
 **ZackTable** is a lightweight, read-only PostgreSQL client for Mac. I built it with SwiftUI and AppKit for a clean, native interface that’s quick to navigate and easy on the eyes. The app is available in English and German.
 
@@ -27,6 +30,18 @@ That’s how finding a table should feel. Press **⌘P**, type a few letters, an
 - 🧹 **Your Mac, your rules.** Choose **Use Without Saving** to keep new query history in memory, or pick a folder for your workspace. Before uninstalling, open **Settings → Prepare for Uninstall…** to review and remove selected workspaces and preferences.
 
 ![ZackTable showing a PostgreSQL schema, a join across two tables and sample results](Images/Preview.png)
+
+<p align="center"><strong>Fast. Native. Beautiful. Private. Simple.</strong></p>
+
+## Why I built ZackTable
+
+I wanted to know where my queries went and what a database app left on my Mac. I built ZackTable so you can check both.
+
+**Where do my queries go?** ZackTable sends SQL directly to the PostgreSQL server you choose. It sends no SQL or results to me, and I can’t watch your queries through the app. Your database server may keep its own logs.
+
+**What stays on my Mac?** A saved workspace stores connection details and submitted SQL in plain text, including failed queries. It excludes query results and the database password field. Open **Settings → Local Data → Show in Finder** to inspect the file. Server logs, backups and synced copies may outlast your local history.
+
+**Check it yourself.** Create a saved test workspace and run `SELECT 6 * 7` on a test database. Use a network monitor to see which servers ZackTable contacts. Inspect the workspace file. The history contains the expression. The result `42` appears in the grid, with no result row saved in the file.
 
 ## Let’s build ZackTable together
 
@@ -54,3 +69,5 @@ If Apple allows promo codes for this program, I’ll send yours privately when Z
 </details>
 
 **Keep private data out of public posts.** Use fictional examples and check screenshots before sharing them. Leave out passwords, connection strings, customer data and workspace files.
+
+<p align="center"><strong>Code fast. Check faster. Zack! ⚡</strong></p>

@@ -23,13 +23,14 @@ En allemand, *zack !* *【tsak】* veut dire « et hop ! »
 
 Votre assistant IA vous dit que le ticket est clos. Vraiment ? Appuyez sur **⌘P**, tapez quelques lettres et *zack !* Voilà votre table. Vérifiez le statut, puis les notes associées. Sont-elles toujours là toutes les deux ?
 
-**ZackTable** est un client PostgreSQL léger pour Mac, en lecture seule. Je l’ai développé avec SwiftUI et AppKit pour vous offrir une interface native et épurée, agréable à l’œil et rapide à parcourir. L’app est disponible en anglais et en allemand.
+**ZackTable** est un client PostgreSQL léger pour Mac. Je l’ai développé avec SwiftUI et AppKit pour vous offrir une interface native et épurée, agréable à l’œil et rapide à parcourir. L’app est disponible en anglais et en allemand.
 
 - ⌨️ **C’était `created_at` ou `created_on` ?** Au fil de la frappe, l’éditeur SQL vous suggère les tables et les colonnes de votre base. Ouvrez un autre onglet pour comparer les résultats sans perdre votre première requête.
 - 🔒 **Vos requêtes vont directement à votre base de données.** À chaque connexion à distance, ZackTable vérifie l’identité du serveur. Les requêtes s’exécutent dans des transactions en lecture seule. Pas de compte ZackTable, pas de collecte de statistiques d’utilisation, pas de programme auxiliaire en arrière-plan.
+- ✏️ **Une valeur erronée ? Corrigez-la sur place.** Double-cliquez sur une cellule dans n’importe quelle table dotée d’une clé primaire. Rien n’est écrit tant que vous n’avez pas appuyé sur **⌘S**, vérifié les modifications et confirmé. Les bases distantes sont verrouillées au départ. Pour les modifier, déverrouillez-les avec Touch ID ou le mot de passe de votre Mac.
 - 🧹 **Votre Mac, vos règles.** Choisissez **Use Without Saving** pour conserver l’historique de vos nouvelles requêtes uniquement en mémoire vive, ou sélectionnez un dossier pour votre espace de travail. Avant de désinstaller l’app, ouvrez **Settings → Prepare for Uninstall…** pour passer en revue vos espaces de travail et vos préférences. Vous choisissez ce que vous voulez supprimer.
 
-![ZackTable affiche un schéma PostgreSQL, une jointure entre deux tables et des résultats fictifs](../Images/Preview.png)
+![ZackTable en vue partagée : à gauche, une requête joignant deux tables et ses résultats ; à droite, la table orders, avec des données fictives](../Images/Preview.png)
 
 <p align="center"><strong>Fast. Native. Beautiful. Private. Simple.</strong></p>
 
@@ -39,7 +40,7 @@ Je voulais savoir où allaient mes requêtes et ce qu’une app de base de donn�
 
 **Où vont mes requêtes ?** ZackTable envoie vos requêtes SQL directement au serveur PostgreSQL de votre choix. Je ne reçois ni vos requêtes ni leurs résultats et je ne peux pas suivre vos requêtes depuis l’app. Votre serveur peut les consigner dans ses journaux.
 
-**Que reste-t-il sur mon Mac ?** Un espace de travail enregistré contient en clair les paramètres de connexion et les requêtes SQL envoyées, même celles qui ont échoué. Les résultats et le contenu du champ de mot de passe en sont exclus. Ouvrez **Settings → Local Data → Show in Finder** pour retrouver le fichier. Des traces peuvent subsister dans les journaux du serveur, les sauvegardes et les copies synchronisées après la suppression de l’historique local.
+**Que reste-t-il sur mon Mac ?** Un espace de travail enregistré contient en clair les paramètres de connexion et les requêtes SQL envoyées, même celles qui ont échoué. Il contient aussi un journal de vos modifications et importations, avec les anciennes et nouvelles valeurs des cellules modifiées. Les résultats des requêtes et le contenu du champ de mot de passe en sont exclus. Ouvrez **Settings → Local Data → Show in Finder** pour retrouver le fichier. Des traces peuvent subsister dans les journaux du serveur, les sauvegardes et les copies synchronisées après la suppression de l’historique local.
 
 **Vérifiez par vous-même.** Enregistrez un nouvel espace de travail et exécutez `SELECT 6 * 7` sur une base de test. Observez les serveurs contactés par ZackTable dans un moniteur réseau. Ouvrez ensuite le fichier de votre espace de travail. Vous y trouverez la requête dans l’historique. Le résultat `42` apparaît dans la grille, sans être enregistré dans le fichier.
 

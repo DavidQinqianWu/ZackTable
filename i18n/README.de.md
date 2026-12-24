@@ -23,13 +23,14 @@ Auf Deutsch heißt *zack!* *【tsak】* so viel wie „und schon ist’s erledig
 
 Dein KI-Assistent sagt, das Ticket sei geschlossen. Stimmt das? Drück **⌘P**, tipp ein paar Buchstaben ein und *zack!* Schon ist die Tabelle da. Schau dir den Status an. Sind auch beide Notizen noch da?
 
-**ZackTable** ist ein schlanker PostgreSQL-Client für den Mac mit reinem Lesezugriff. Mit SwiftUI und AppKit habe ich eine native Mac-Oberfläche gestaltet, die angenehm fürs Auge ist und in der du dich schnell zurechtfindest. Die App gibt es auf Deutsch und Englisch.
+**ZackTable** ist ein schlanker PostgreSQL-Client für den Mac. Mit SwiftUI und AppKit habe ich eine native Mac-Oberfläche gestaltet, die angenehm fürs Auge ist und in der du dich schnell zurechtfindest. Die App gibt es auf Deutsch und Englisch.
 
 - ⌨️ **Hieß die Spalte `created_at` oder `created_on`?** Beim Tippen schlägt dir der SQL-Editor Tabellen und Spalten aus deiner Datenbank vor. Öffne einen zweiten Tab, um die Ergebnisse zu vergleichen. Deine erste Abfrage bleibt dabei erhalten.
 - 🔒 **Deine Abfragen gehen direkt an deine Datenbank.** Bei Remote-Verbindungen prüft ZackTable die Identität des Servers. Abfragen laufen in Transaktionen mit reinem Lesezugriff. Kein ZackTable-Konto, keine Nutzungsanalyse, kein Hilfsprogramm im Hintergrund.
+- ✏️ **Falscher Wert entdeckt? Korrigier ihn direkt.** Doppelklick auf eine Zelle, in jeder Tabelle mit Primärschlüssel. Geschrieben wird erst, wenn du **⌘S** drückst, die Änderungen prüfst und bestätigst. Entfernte Datenbanken sind zunächst gesperrt. Für Änderungen entsperrst du sie mit Touch ID oder deinem Mac-Passwort.
 - 🧹 **Dein Mac, deine Regeln.** Wählst du **Ohne Speichern**, bleibt der Verlauf neuer Abfragen nur im Arbeitsspeicher. Du kannst auch einen Ordner für deinen Arbeitsbereich wählen. Unter **Einstellungen → Deinstallation vorbereiten…** kannst du vor der Deinstallation deine Arbeitsbereiche und Einstellungen prüfen und gezielt entfernen.
 
-![ZackTable mit einem PostgreSQL-Schema, einem Join über zwei Tabellen und Beispielergebnissen](../Images/Preview.png)
+![ZackTable in geteilter Ansicht: links eine Abfrage über zwei Tabellen mit Ergebnissen, rechts die Tabelle orders, alles mit Beispieldaten](../Images/Preview.png)
 
 <p align="center"><strong>Fast. Native. Beautiful. Private. Simple.</strong></p>
 
@@ -39,7 +40,7 @@ Ich wollte wissen, wohin meine Abfragen gehen und was eine Datenbank-App auf mei
 
 **Wohin gehen meine Abfragen?** ZackTable sendet SQL direkt an den PostgreSQL-Server, den du auswählst. Ich erhalte weder deine Abfragen noch die Ergebnisse und kann deine Abfragen über die App nicht mitlesen. Dein Datenbankserver kann sie protokollieren.
 
-**Was bleibt auf meinem Mac?** Ein gespeicherter Arbeitsbereich enthält Verbindungsdaten und abgeschickte SQL-Abfragen im Klartext, auch fehlgeschlagene. Ergebnisse und das Passwort aus dem Passwortfeld werden dort nicht gespeichert. Unter **Einstellungen → Lokale Daten → Im Finder anzeigen** findest du die Datei. Auch nach dem Löschen des lokalen Verlaufs können Einträge in Serverprotokollen, Backups oder synchronisierten Kopien verbleiben.
+**Was bleibt auf meinem Mac?** Ein gespeicherter Arbeitsbereich enthält Verbindungsdaten und abgeschickte SQL-Abfragen im Klartext, auch fehlgeschlagene. Dazu kommt ein Protokoll deiner Änderungen und Importe, mit den alten und neuen Werten bearbeiteter Zellen. Abfrageergebnisse und das Passwort aus dem Passwortfeld werden dort nicht gespeichert. Unter **Einstellungen → Lokale Daten → Im Finder anzeigen** findest du die Datei. Auch nach dem Löschen des lokalen Verlaufs können Einträge in Serverprotokollen, Backups oder synchronisierten Kopien verbleiben.
 
 **Probier es selbst aus.** Speichere einen neuen Testarbeitsbereich und führe `SELECT 6 * 7` in einer Testdatenbank aus. Sieh in einem Netzwerkmonitor nach, mit welchen Servern sich ZackTable verbindet. Öffne dann die Datei des Arbeitsbereichs. Im Verlauf steht die Abfrage. Das Ergebnis `42` siehst du in der Tabelle, die Ergebniszeile wird nicht mitgespeichert.
 
